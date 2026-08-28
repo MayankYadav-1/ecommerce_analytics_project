@@ -45,7 +45,6 @@ ecommerce_analytics_project/
 │   └── ecommerce_analysis.sql
 ├── python/
 │   └── analysis.py
-├── dashboard/
 └── README.md
 ```
 
